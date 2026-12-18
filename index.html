@@ -11,7 +11,7 @@
     <meta property="og:locale" content="pt_BR">
     <meta property="og:title" content="Daniel Ribeiro | Dados e Cibersegurança">
     <meta property="og:description" content="Dados de segurança transformados em informação para decidir. Veja meus projetos.">
-    <meta property="og:url" content="https://SEU_USUARIO.github.io/portfolio/">
+    <meta property="og:url" content="https://danielribelro.github.io/portfolio/">
 
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050505'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='28' font-weight='800' fill='white' text-anchor='middle'%3EDR%3C/text%3E%3C/svg%3E">
 
@@ -57,7 +57,7 @@
                 <p>Sou Daniel, estudante de ADS com formação em Guerra Cibernética. Coleto, trato e analiso dados aplicados à segurança da informação.</p>
                 <div class="hero-btns">
                     <a href="#projetos" class="btn-primary">Ver projetos</a>
-                    <a href="https://github.com/danielribelros" target="_blank" rel="noopener noreferrer" class="btn-secondary">GitHub <i class="fab fa-github" aria-hidden="true"></i></a>
+                    <a href="https://github.com/danielribelro" target="_blank" rel="noopener noreferrer" class="btn-secondary">GitHub <i class="fab fa-github" aria-hidden="true"></i></a>
                     <a href="https://www.linkedin.com/in/danielribeirodev/" target="_blank" rel="noopener noreferrer" class="btn-secondary">LinkedIn <i class="fab fa-linkedin" aria-hidden="true"></i></a>
                 </div>
             </div>
@@ -86,6 +86,9 @@
 
                 <h3 class="skill-subtitle">Uso nos meus projetos</h3>
                 <ul class="skill-grid">
+                    <li class="skill-item"><i class="devicon-python-plain colored" aria-hidden="true"></i><span>Python</span></li>
+                    <li class="skill-item"><i class="devicon-pandas-original colored" aria-hidden="true"></i><span>Pandas</span></li>
+                    <li class="skill-item"><i class="devicon-sqlite-plain colored" aria-hidden="true"></i><span>SQL / SQLite</span></li>
                     <li class="skill-item"><i class="devicon-typescript-plain colored" aria-hidden="true"></i><span>TypeScript</span></li>
                     <li class="skill-item"><i class="devicon-javascript-plain colored" aria-hidden="true"></i><span>JavaScript</span></li>
                     <li class="skill-item"><i class="devicon-githubactions-plain colored" aria-hidden="true"></i><span>GitHub Actions</span></li>
@@ -96,10 +99,7 @@
 
                 <h3 class="skill-subtitle">Em estudo (foco em dados)</h3>
                 <ul class="skill-grid">
-                    <li class="skill-item em-estudo"><i class="devicon-python-plain colored" aria-hidden="true"></i><span>Python</span><small>em estudo</small></li>
-                    <li class="skill-item em-estudo"><i class="devicon-pandas-original colored" aria-hidden="true"></i><span>Pandas</span><small>em estudo</small></li>
                     <li class="skill-item em-estudo"><i class="devicon-numpy-original colored" aria-hidden="true"></i><span>NumPy</span><small>em estudo</small></li>
-                    <li class="skill-item em-estudo"><i class="devicon-postgresql-plain colored" aria-hidden="true"></i><span>SQL</span><small>em estudo</small></li>
                     <li class="skill-item em-estudo"><i class="devicon-jupyter-plain colored" aria-hidden="true"></i><span>Jupyter</span><small>em estudo</small></li>
                     <li class="skill-item em-estudo"><i class="fas fa-file-excel" aria-hidden="true"></i><span>Excel</span><small>em estudo</small></li>
                     <li class="skill-item em-estudo"><i class="fas fa-chart-simple" aria-hidden="true"></i><span>Power BI</span><small>em estudo</small></li>
@@ -136,6 +136,48 @@
 
                     <article class="project-card">
                         <div class="project-info">
+                            <span class="project-tag">SQL &amp; Dados · dados simulados</span>
+                            <h3>Análise SQL de um E-commerce</h3>
+                            <p>Banco relacional de um e-commerce fictício, com consultas SQL de vários níveis que respondem perguntas de negócio e geram gráficos.</p>
+                            <ul class="project-points">
+                                <li>5 tabelas relacionadas: 500 clientes, 100 produtos, 3.000 pedidos e mais de 7 mil itens, gerados com Faker</li>
+                                <li>9 consultas em 4 níveis: JOINs, agregações, CTEs e window functions (LAG, RANK)</li>
+                                <li>Insights como faturamento por categoria, ticket médio por estado e receita mensal, ignorando meses incompletos</li>
+                            </ul>
+                            <ul class="project-meta">
+                                <li><i class="devicon-python-plain" aria-hidden="true"></i> Python</li>
+                                <li><i class="devicon-sqlite-plain" aria-hidden="true"></i> SQLite</li>
+                                <li><i class="devicon-pandas-original" aria-hidden="true"></i> Pandas</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="https://github.com/danielribelro/projeto-sql-ecommerce" target="_blank" rel="noopener noreferrer" class="btn-live">Ver projeto no GitHub <i class="fab fa-github" aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-info">
+                            <span class="project-tag">SQL &amp; Dados · dados simulados</span>
+                            <h3>Análise de Hábitos Pessoais</h3>
+                            <p>Projeto que organiza hábitos diários (sono, estudo, exercício, humor e tela) em um banco SQLite e usa SQL para testar hipóteses sobre a rotina.</p>
+                            <ul class="project-points">
+                                <li>6 consultas com CASE WHEN, funções de data e window functions</li>
+                                <li>Média móvel de 7 dias do humor e detecção de sequências de dias com exercício</li>
+                                <li>Preparado para receber meus registros reais, com os dados pessoais fora do repositório</li>
+                            </ul>
+                            <ul class="project-meta">
+                                <li><i class="devicon-python-plain" aria-hidden="true"></i> Python</li>
+                                <li><i class="devicon-sqlite-plain" aria-hidden="true"></i> SQLite</li>
+                                <li><i class="devicon-pandas-original" aria-hidden="true"></i> Pandas</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="https://github.com/danielribelro/Analise-de-Habitos-Pessoais" target="_blank" rel="noopener noreferrer" class="btn-live">Ver projeto no GitHub <i class="fab fa-github" aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-info">
                             <span class="project-tag">Dashboard &amp; Dados</span>
                             <h3>Setup Health Pro - Monitor de Hardware</h3>
                             <p>Dashboard para gestão de manutenção de PC, com visualização dinâmica dos dados e alertas visuais por status.</p>
@@ -152,8 +194,8 @@
 
                     <!--
                         PRÓXIMO PROJETO: análise do kev.json em Python (pandas) num notebook.
-                        Quando publicar, tire este comentário, troque o link e mova Python,
-                        Pandas e Jupyter para o bloco "Uso nos meus projetos".
+                        Quando publicar, tire este comentário, troque o link e mova o Jupyter
+                        para o bloco "Uso nos meus projetos".
 
                     <article class="project-card">
                         <div class="project-info">
@@ -184,7 +226,7 @@
                 </p>
 
                 <div class="contact-links">
-                    <a href="https://mail.google.com/mail/?view=cm&to=danielsribelro.contato@gmail.com&su=Contato%20pelo%20portf%C3%B3lio" target="_blank" rel="noopener noreferrer" class="btn-primary"><i class="fas fa-envelope" aria-hidden="true"></i> Enviar e-mail</a>                    
+                    <a href="https://mail.google.com/mail/?view=cm&to=danielsribelro.contato@gmail.com&su=Contato%20pelo%20portf%C3%B3lio" target="_blank" rel="noopener noreferrer" class="btn-primary"><i class="fas fa-envelope" aria-hidden="true"></i> Enviar e-mail</a>
                     <a href="https://www.linkedin.com/in/danielribeirodev/" target="_blank" rel="noopener noreferrer" class="btn-secondary"><i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
                     <a href="https://github.com/danielribelro" target="_blank" rel="noopener noreferrer" class="btn-secondary"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
                 </div>
